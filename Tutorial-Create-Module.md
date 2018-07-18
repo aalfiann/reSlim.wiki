@@ -228,13 +228,13 @@ Auto integration into reSlim with Packager module
 To create online installation with Packager module is require:
 - Zip Archive source must be online
 
-#### 1. Create Zip Archive Source
+#### A. Create Zip Archive Source
 1. Create repository in github for example is **reslim-modules-first_mod**
 2. Upload all this files to your github repository,  
 then you will get the archive source is >> https://**{github.com/youraccount}**/reslim-modules-first_mod/archive/master.zip 
 3. Namespace is **modules/first_mod**
 
-#### 2. Installation with Packager module
+#### B. Installation with Packager module
 Make AJAX GET request to >>
     http://**{yourdomain.com}**/api/packager/install/zip/safely/**{yourusername}**/**{yourtoken}**/?lang=en&source=**{zip archive source}**&namespace=**{modul namespace}**
 
