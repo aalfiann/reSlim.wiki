@@ -48,3 +48,9 @@ Explanation:
 7. package->license->url : This is the url of the license.
 8. package->author->name : This is the name of the author project
 9. package->author->url : This is the url to contact the author
+
+Note:  
+If your project require other module, just add this in package.json  
+```json
+"dependency": ["namespace/othermodule1","namespace/othermodule2","namespace/othermodule3"]
+```
