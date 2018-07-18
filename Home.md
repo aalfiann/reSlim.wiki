@@ -37,6 +37,10 @@ Learning Slim Framework 3 will make you easy to understand about reSlim project.
 The token is always generated new when You relogin and the token is will expired in 7 days as default.<br>
 If You logout or change password or delete user, the token will be clear automatically.
 
+### * Default superuser account:  
+    Username : reslim  
+    Password : reslim
+
 ---
 System Requirements
 ---------------
