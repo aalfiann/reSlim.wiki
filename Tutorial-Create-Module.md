@@ -5,10 +5,11 @@ In this tutorial, we will create very simple app or module.
 ## Requirement structure
 For every basic structure module is require:
 1. package.json
-2. LICENSE.md
-3. README.md
-4. MainClass.php >> Assume this is your main class
-5. mainclass.router.php >> Assume this is router for your main class
+2. MainClass.php >> Assume this is your main class
+3. mainclass.router.php >> Assume this is router for your main class
+4. index.php
+5. README.md
+6. LICENSE.md
 
 ### Begin to create module first_mod
 Now we start to create first module name **first_mod**  
@@ -82,7 +83,7 @@ use PDO;                                            //To connect with database
         //base var
         protected $basepath,$baseurl,$basemod;
         //master var
-		var $username,$token;
+	var $username,$token;
         
         //construct database object
         function __construct($db=null) {
@@ -165,3 +166,52 @@ use \classes\middleware\ApiKey as ApiKey;                       //ApiKey Middlew
         return classes\Cors::modify($response,$body,200);
     });
 ```
+
+#### 4. Create index file index.php
+This **index.php** just to prevent user directly route to your url project module
+```php
+<?php header('Content-type:application/json; charset=utf-8');header("Access-Control-Allow-Origin: *");header("Access-Control-Allow-Headers: X-Requested-With, Content-Type, Accept, Origin, Authorization");header('HTTP/1.0 403 Forbidden');echo '{
+  "status": "error",
+  "code": "403",
+  "message": "This page is forbidden."
+}';?>
+```
+#### 5. Create file README.md
+Remember that the letters of **README** must **uppercase**
+```md
+### Detail module information
+
+1. Namespace >> **modules/first_mod**
+2. Zip Archive source >> 
+    https://github.com/aalfiann/reSlim-modules-first_mod/archive/master.zip
+
+### How to Integrate this module into reSlim?
+
+1. Download zip then upload to reSlim server to the **modules/**
+2. Extract zip then you will get new folder like **reSlim-modules-first_mod-master**
+3. Rename foldername **reSlim-modules-first_mod-master** to **first_mod**
+4. Done
+
+### How to Integrate this module into reSlim with Packager?
+
+1. Make AJAX GET request to >>
+    http://**{yourdomain.com}**/api/packager/install/zip/safely/**{yourusername}**/**{yourtoken}**/?lang=en&source=**{zip archive source}**&namespace=**{modul namespace}**
+
+### Want to learn other modules?
+
+We have several modules for you to learn.  
+Just visit >> [reSlim modules](https://github.com/aalfiann/reslim-modules)
+```
+
+#### 6. Create file LICENSE.md
+Remember that the letters of **LICENSE** must **uppercase**
+```md
+Copyright (c) 2018 M ABD AZIZ ALFIAN
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+``` 
+
