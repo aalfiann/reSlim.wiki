@@ -1,4 +1,4 @@
-About Folder System
+About Structure Folder System
 ---------------  
 Folder system is inside **src** folder  
 * src/
