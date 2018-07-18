@@ -30,6 +30,13 @@ I recommend you to use PostMan an add ons in Google Chrome to get Started with t
 reSlim is based from Slim Framework 3.  
 Learning Slim Framework 3 will make you easy to understand about reSlim project.
 
+### * The concept authentication in reSlim
+1. Register account first
+2. Then You have to login to get the generated new token
+
+The token is always generated new when You relogin and the token is will expired in 7 days as default.<br>
+If You logout or change password or delete user, the token will be clear automatically.
+
 ---
 System Requirements
 ---------------
