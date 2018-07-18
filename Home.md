@@ -1,3 +1,6 @@
-Welcome to the reSlim wiki!
+Welcome to the reSlim Documentation
 
-The wiki about reSlim still under progress.
+- [Get Started](https://github.com/aalfiann/reSlim/wiki/Get-Started)
+- [Structure Folder](https://github.com/aalfiann/reSlim/wiki/Structure-Folder)
+- [Tutorial Create Module](https://github.com/aalfiann/reSlim/wiki/Tutorial-Create-Module)
+
