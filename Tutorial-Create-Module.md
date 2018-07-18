@@ -12,9 +12,9 @@ For every basic structure module is require:
 6. LICENSE.md
 
 ### Begin to create module first_mod
-Now we start to create first module name **first_mod**  
-Folder name is **first_mod**  
-And namespace will be **modules/first_mod** because namespace should following the folder name
+Now we start to create first module name **FirstMod**  
+Directory/folder name is **first_mod**  
+And namespace will be **modules/first_mod** because namespace should following the parent directory/folder name
 
 #### 1. Create file package.json
 Here is the minimum structure of **package.json**
@@ -215,3 +215,29 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ``` 
 
+Manual Integration into reSlim
+---
+1. Go to folder **src/modules**
+2. Create directory/folder name **first_mod**
+3. Paste all this files into directory **first_mod**
+4. Done
+
+Auto integration into reSlim with Packager module
+---
+#### Requirements
+To create online installation with Packager module is require:
+- Zip Archive source must be online
+
+#### 1. Create Zip Archive Source
+1. Create repository in github for example is **reslim-modules-first_mod**
+2. Upload all this files to your github repository,  
+then you will get the archive source is >> https://**{github.com/youraccount}**/reslim-modules-first_mod/archive/master.zip 
+3. Namespace is **modules/first_mod**
+
+#### 2. Installation with Packager module
+Make AJAX GET request to >>
+    http://**{yourdomain.com}**/api/packager/install/zip/safely/**{yourusername}**/**{yourtoken}**/?lang=en&source=**{zip archive source}**&namespace=**{modul namespace}**
+
+
+Thanks for using reSlim  
+All of this source module is available in here >> https://github.com/aalfiann/reSlim-modules-first_mod
