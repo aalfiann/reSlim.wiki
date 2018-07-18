@@ -39,11 +39,12 @@ Here is the minimum structure of **package.json**
 }
 ```
 Explanation:  
-1. package->name : This is your module name
+1. package->name : This is your project name
 2. package->url : This is your project url
 3. package->description : This is your project description
 4. package->version : This is your project version
 5. package->require : This to set what is the minimum reslim version for your project requirement
 6. package->license->type : This is the type of the license. Ex. MIT, Apache2, etc.
 7. package->license->url : This is the url of the license.
-
+8. package->author->name : This is the name of the author project
+9. package->author->url : This is the url to contact the author
