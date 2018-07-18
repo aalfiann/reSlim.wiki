@@ -10,7 +10,12 @@ For every basic structure module is require:
 4. MainClass.php >> Assume this is your main class
 5. mainclass.router.php >> Assume this is router for your main class
 
-### 1. Create file package.json
+### Begin to create module first_mod
+Now we start to create first module name **first_mod**  
+Folder name is **first_mod**  
+And namespace will be **modules/first_mod** because namespace should following the folder name
+
+#### 1. Create file package.json
 ```json
 {
     "package": {
