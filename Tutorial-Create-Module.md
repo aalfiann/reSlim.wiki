@@ -52,5 +52,9 @@ Explanation:
 Note:  
 If your project require other module, just add this in package.json  
 ```json
-"dependency": ["namespace/othermodule1","namespace/othermodule2","namespace/othermodule3"]
+"dependency": [
+    "modules/othermodule1",
+    "modules/othermodule2",
+    "modules/othermodule3"
+]
 ```
