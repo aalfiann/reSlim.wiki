@@ -214,7 +214,7 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ``` 
-
+---
 Manual Integration into reSlim
 ---
 1. Go to folder **src/modules**
@@ -238,6 +238,11 @@ then you will get the archive source is >> https://**{github.com/youraccount}**/
 Make AJAX GET request to >>
     http://**{yourdomain.com}**/api/packager/install/zip/safely/**{yourusername}**/**{yourtoken}**/?lang=en&source=**{zip archive source}**&namespace=**{modul namespace}**
 
-
+---
 Thanks for using reSlim  
-All of this source module is available in here >> https://github.com/aalfiann/reSlim-modules-first_mod
+All of this source module is available in here >> https://github.com/aalfiann/reSlim-modules-first_mod  
+  
+### Want to learn other modules?
+
+We have several modules for you to learn.  
+Just visit >> [reSlim modules](https://github.com/aalfiann/reslim-modules)
