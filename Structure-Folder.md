@@ -75,7 +75,8 @@ You can add your custom log in your any container or router.
 You have to create new folder for each different app or module project.
 
 **How to create new reSlim modules?**  
-Please look at this very simple project on [Github.com](https://github.com/aalfiann/reSlim-modules-first_mod).  
+You can learn from documentation here >> [Tutorial Create Module](https://github.com/aalfiann/reSlim/wiki/Tutorial-Create-Module).  
+Or learn directly from this very simple project on [Github.com](https://github.com/aalfiann/reSlim-modules-first_mod).  
 
 ### routers/
 
