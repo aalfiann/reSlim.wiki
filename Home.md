@@ -19,7 +19,7 @@ You can learn from there
 I recommend you to use PostMan an add ons in Google Chrome to get Started with test.
 
 1. Import reSlim.sql in your database then config your database connection in config.php inside folder **reslim/src/**
-2. Import file **reSlim User.postman_collection.json** in your PostMan.
+2. Import file **reSlim.postman_collection.json** in your PostMan.
 3. Edit the request path in PostMan. Because the example test is using my path server which is my server is run in http://localhost:1337 
     The path to run reSlim is inside folder api.<br> 
     Example for my case is: http://localhost:1337/reslim/src/api/<br><br>
