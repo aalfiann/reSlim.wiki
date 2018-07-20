@@ -1,5 +1,4 @@
-How to use
----
+
 API Documentation is using Postman json file as default.  
 The Postman file is located at **reslim/resources/postman**  
 But here is the simple and quick start how to use the reSlim framework.
