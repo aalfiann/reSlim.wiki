@@ -2,6 +2,7 @@
 Welcome to the reSlim Documentation
 
 - [Get Started](https://github.com/aalfiann/reSlim/wiki/Get-Started)
+- [How to use](https://github.com/aalfiann/reSlim/wiki/How-to-use)
 - [Structure Folder](https://github.com/aalfiann/reSlim/wiki/Structure-Folder)
 - [Tutorial Create Module](https://github.com/aalfiann/reSlim/wiki/Tutorial-Create-Module)
 
