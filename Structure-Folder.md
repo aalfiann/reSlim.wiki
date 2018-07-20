@@ -27,6 +27,7 @@ Folder system is inside **src** folder
         * Mailer.php (For sending mail)
         * Pagination.php (For pagination json response)
         * SimpleCache.php (For handle cache server side)
+        * UniversalCache.php (For handle cache with json format key-value only)
         * Upload.php (For user upload and management file)
         * User.php (For user management)
         * Validation.php (For validation)
@@ -42,7 +43,7 @@ Folder system is inside **src** folder
     * routers/
         * index.php (Default forbidden page)
         * index.router.php
-	    * logs.router.php
+	* logs.router.php
         * mail.router.php
         * maintenance.router.php
         * test.router.php (For tester only)
