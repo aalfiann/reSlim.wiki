@@ -13,7 +13,7 @@ Password : reslim
 ---
 ### How to get the token?
 You can use the default superuser account to login  
-Just make Post request to http://localhost:1337/reSlim/src/api/user/login
+Just make **POST** request to http://localhost:1337/reSlim/src/api/user/login
 
 Form Data:
 - Username => Length is 1-50 {alphanumeric,lowercase,required}
@@ -21,11 +21,11 @@ Form Data:
 
 ---
 ### How to verify the token?
-Just make Get request to http://localhost:1337/reSlim/src/api/user/verify/ **{yourtoken}**
+Just make **GET** request to http://localhost:1337/reSlim/src/api/user/verify/ **{yourtoken}**
 
 ---
 ### How to create the API Key?  
-Just make Post request to http://localhost:1337/reSlim/src/api/user/keys/create  
+Just make **POST** request to http://localhost:1337/reSlim/src/api/user/keys/create  
 
 Form Data:
 - Username => Length is 1-50 {alphanumeric,lowercase,required}
@@ -34,7 +34,7 @@ Form Data:
 
 ---
 ### How to update API Key?
-Just make Post request to http://localhost:1337/reSlim/src/api/user/keys/update
+Just make **POST** request to http://localhost:1337/reSlim/src/api/user/keys/update
 
 Form Data:
 - Username => Length is 1-50 {alphanumeric,lowercase,required}
@@ -44,7 +44,7 @@ Form Data:
 
 ---
 ### How to delete API Key?
-Just make Post request to http://localhost:1337/reSlim/src/api/user/keys/delete
+Just make **POST** request to http://localhost:1337/reSlim/src/api/user/keys/delete
 
 Form Data:
 - Username => Length is 1-50 {alphanumeric,lowercase,required}
@@ -52,3 +52,5 @@ Form Data:
 - ApiKey => Length is 1-250 {required}
 
 ---
+### How to show all my data API Key?
+Just make **GET** request to http://localhost:1337/reSlim/src/api/user/ **{username}** /keys/data/search/ **{page}** / **{itemsperpage}** / **{yourtoken}** /?query= **{your query to search data}**
