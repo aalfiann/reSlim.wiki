@@ -19,6 +19,8 @@ Form Data:
 - Username => Length is 1-50 {alphanumeric,lowercase,required}
 - Password => Length is 0-50 {case sensitive,required}
 
+Note:
+- Token will automatically expired on 7days or if you have already logout
 ---
 ### How to verify the token?
 Just make **GET** request to http://localhost:1337/reSlim/src/api/user/verify/ **{yourtoken}**
