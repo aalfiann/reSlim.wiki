@@ -10,7 +10,7 @@ Welcome to the reSlim Documentation
 Note:  
 reSlim documentation will always be updated and may change at any time
 
-Learn more deeply
+Learn more deep
 -----------------
 ### * Learn from test router
 We created several simple function on the **test.router.php** which is located at **src/router/**.  
