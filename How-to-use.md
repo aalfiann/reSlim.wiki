@@ -1,9 +1,4 @@
 
-API Documentation is using Postman json file as default.  
-The Postman file is located at **reslim/resources/postman**  
-But here is the simple and quick start how to use the reSlim framework.
-
----
 ### Where is my account?
 There is already default superuser account:  
 ```
@@ -55,4 +50,14 @@ Form Data:
 
 ---
 ### How to show all my data API Key?
-Just make **GET** request to http://localhost:1337/reSlim/src/api/user/ **{username}** /keys/data/search/ **{page}** / **{itemsperpage}** / **{yourtoken}** /?query= **{your query to search data}**
+Just make **GET** request to http://localhost:1337/reSlim/src/api/user/ **{username}** /keys/data/search/ **{page}** / **{itemsperpage}** / **{yourtoken}** /?query= **{your query to search data}**  
+
+---
+Learn more with API Documentation!
+---
+API Documentation is using Postman json file as default.  
+The Postman file is located at **reslim/resources/postman**  
+
+* Each directory modules also included with API Documentation Postman
+
+---
