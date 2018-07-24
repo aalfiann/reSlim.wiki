@@ -43,7 +43,7 @@ Folder system is inside **src** folder
     * routers/
         * index.php (Default forbidden page)
         * index.router.php
-	* logs.router.php
+        * logs.router.php
         * mail.router.php
         * maintenance.router.php
         * test.router.php (For tester only)
