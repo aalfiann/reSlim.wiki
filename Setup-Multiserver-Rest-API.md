@@ -35,3 +35,7 @@ If you still want to use filebased cache you should modify cache time in each ro
 
 **2. Done**  
 Now your rest api is able to run multiserver. You can set through loadbalancer proxy or just create random connection to rest api url from frontend UI.
+
+### Tips
+- Multiserver will stronger if you setup **master to master** or using **clustered** database.  
+- Cache for multiserver is recommended to use **redis** or **memcached**. But as default we don't provide cache in memory based like **redis**, **memcached**, etc. Because reSlim project want to always minimal so developer are able and free to built what they want about their project.
