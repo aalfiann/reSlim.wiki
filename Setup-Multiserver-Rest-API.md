@@ -28,8 +28,10 @@ $config['reslim']['simplecache']    = false;
 $config['reslim']['universalcache'] = false;
 ```
 **Explanation**  
-**SimpleCache** and **UniversalCache** should be disabled because it uses filebased cache.  
-If you still want to use filebased cache you should modify cache time in each router to maximum 60 seconds manually.
+- **SimpleCache** and **UniversalCache** should be disabled because it uses filebased cache.  
+If you still want to use filebased cache you should modify cache time in each router to maximum 60 seconds manuay app. 
+ 
+- Why we can allow authcache? Because it will cache the result of verified token and this will not touch any data from your app.  
 
 **2. Done**  
 Now your rest api is able to run multiserver. You can set through loadbalancer proxy or just create random connection to rest api url from frontend UI.
