@@ -242,6 +242,9 @@ Make AJAX GET request to >>
 Thanks for using reSlim  
 All of this source module is available in here >> https://github.com/aalfiann/reSlim-modules-first_mod  
   
+### Start with Starter package
+You can save more minutes to create an app quickly with just modify this >> [Starter](https://github.com/aalfiann/reSlim-modules-starter)
+
 ### Want to learn other modules?
 
 We have several modules for you to learn.  
