@@ -36,7 +36,9 @@ If you still want to use filebased cache you should modify cache time in each ro
 Now your rest api is able to run multiserver. You can set through loadbalancer proxy or just create random connection to rest api url from frontend UI.
 
 ### B. If You have Redis server
-**1. Assume that you have online Redis server on IP 111.111.111.001**  
+**1. We support Redis since reSlim version 1.15.0**  
+
+**2. Assume that you have online Redis server on IP 111.111.111.001**  
 Example Config in Server A
 ```php
 $config['reslim']['authcache']      = true;
@@ -61,7 +63,7 @@ $config['redis']['option']          = [];
 - Make sure the Redis parameter using IP address which is already online.  
 - We use predis library, for more detail you can read at here >> https://github.com/nrk/predis/wiki
 
-**2. Done**  
+**3. Done**  
 Now your rest api is able to run multiserver. You can set through loadbalancer proxy or just create random connection to rest api url from frontend UI.
 
 ### Tips
