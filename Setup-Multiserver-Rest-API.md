@@ -4,7 +4,6 @@ One of benefit using Rest API is able to run multiserver to scale horizontally p
 
 ### Limitation
 - Upload File is use dynamic url, so in frontend UI you should set which server is going to become image hosting.
-- **SimpleCache** and **UniversalCache** class is a filebased cache and works great for single server.
 - **FlexibleConfig** is using SQLite, which is can not be shared using PDO. The reason we use this because there is probability to set different config in each server.
 
 ### Use case
