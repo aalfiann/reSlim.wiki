@@ -59,9 +59,9 @@ $config['redis']['parameter']       = ['tcp://111.111.111.001:6379'];
 $config['redis']['option']          = [];
 ```
 **Explanation**  
-- Set Redis enable to true and you can changed the redis parameter or set the option redis.  
+- Set Redis enable to true to activate cache using Redis.  
 - Make sure the Redis parameter using IP address which is already online.  
-- We use predis library, for more detail you can read at here >> https://github.com/nrk/predis/wiki
+- We use predis library, for more detail about **redis parameter and option**, you can read at here >> https://github.com/nrk/predis/wiki
 
 **3. Done**  
 Now your rest api is able to run multiserver. You can set through loadbalancer proxy or just create random connection to rest api url from frontend UI.
