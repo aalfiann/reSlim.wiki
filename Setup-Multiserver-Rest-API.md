@@ -42,6 +42,12 @@ $config['cache']['listenfrom']      = ['http://server1.yourdomain.com/api'];
 **Note:**  
 - Don't worry about the blocking php, because transfer is using parallel request (non blocking).
 - If you have multiserver more than 4 servers. Then you should go with **Redis** because filebased cache transfer will take much bandwidth and will increase the CPU usage as this will do transfer to many servers.
+- SimpleCache will not work if your server is on subfolder,  
+Example:  
+  - http://yourdomain.com/server1/api >> This won't work
+  - http://yourdomain.com/server2/api >> This won't work
+  - http://server1.yourdomain.com/api >> WORK
+  - http://server2.yourdomain.com/api >> WORK
 
 **2. Done**  
 Now your rest api is able to run multiserver. You can set through loadbalancer proxy or just create random connection to rest api url from frontend UI.
