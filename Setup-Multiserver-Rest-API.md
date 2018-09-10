@@ -36,7 +36,7 @@ $config['cache']['secretkey']       = 'abc123def';
 $config['cache']['listenfrom']      = ['http://server1.yourdomain.com/api'];
 ```
 **Explanation**  
-- $config['cache']['secretkey'] on server A and server B have to same value, because this work like a password to protect your data transfer.
+- $config['cache']['secretkey'] on server A and server B have to same value, because this will work like a password to protect your data transfer.
 - Don't ever input same domain in $config['cache']['listenfrom'], You must input your another server to listen the incoming data transfer.
 
 **Note:**  
