@@ -12,25 +12,36 @@ Assume that we have two server and all server only use single same database.
 - Server B : IP 111.111.111.002 >> server2.yourdomain.com/api
 
 ### A. If You Don't have Redis server
-**1. Disable built-in cache (SimpleCache and UniversalCache)**  
+Cache transfer is available since reSlim version **1.17.0**  
+  
+**1. Edit the config.php of each servers:**  
+  
 Example Config in Server A
 ```php
 $config['reslim']['authcache']      = true;
-$config['reslim']['simplecache']    = false;
-$config['reslim']['universalcache'] = false;
+$config['reslim']['simplecache']    = true;
+$config['reslim']['universalcache'] = true;
+$config['cache']['transfer']        = true;
+$config['cache']['secretkey']       = 'abc123def';
+$config['cache']['listenfrom']      = ['http://server2.yourdomain.com/api'];
 ```
 
 Example Config in Server B
 ```php
 $config['reslim']['authcache']      = true;
-$config['reslim']['simplecache']    = false;
-$config['reslim']['universalcache'] = false;
+$config['reslim']['simplecache']    = true;
+$config['reslim']['universalcache'] = true;
+$config['cache']['transfer']        = true;
+$config['cache']['secretkey']       = 'abc123def';
+$config['cache']['listenfrom']      = ['http://server1.yourdomain.com/api'];
 ```
 **Explanation**  
-- **SimpleCache** and **UniversalCache** should be disabled because it uses filebased cache.  
-If you still want to use filebased cache you should modify cache time in each router to maximum 60 seconds manualy. 
- 
-- Why we can allow authcache? Because it will cache the result of verified token and this will not touch any data from your app.  
+- $config['cache']['secretkey'] on server A and server B have to same value, because this work like a password to protect your data transfer.
+- Don't ever input same domain in $config['cache']['listenfrom'], You must input your another server to listen the incoming data transfer.
+
+**Note:**  
+- Don't worry about the blocking php, because transfer is using parallel request (non blocking).
+- If you have multiserver more than 4 servers. Then you should go with **Redis** because filebased cache transfer will take much bandwidth and will increase the CPU usage as this will do transfer to many servers.
 
 **2. Done**  
 Now your rest api is able to run multiserver. You can set through loadbalancer proxy or just create random connection to rest api url from frontend UI.
@@ -44,6 +55,7 @@ Example Config in Server A
 $config['reslim']['authcache']      = true;
 $config['reslim']['simplecache']    = true;
 $config['reslim']['universalcache'] = true;
+$config['cache']['transfer']        = false;
 $config['redis']['enable']          = true;
 $config['redis']['parameter']       = ['tcp://111.111.111.001:6379'];
 $config['redis']['option']          = [];
@@ -54,6 +66,7 @@ Example Config in Server B
 $config['reslim']['authcache']      = true;
 $config['reslim']['simplecache']    = true;
 $config['reslim']['universalcache'] = true;
+$config['cache']['transfer']        = false;
 $config['redis']['enable']          = true;
 $config['redis']['parameter']       = ['tcp://111.111.111.001:6379'];
 $config['redis']['option']          = [];
@@ -68,4 +81,4 @@ Now your rest api is able to run multiserver. You can set through loadbalancer p
 
 ### Tips
 - Multiserver will stronger if you setup **master to master** or using **clustered** database.  
-- Cache for multiserver is recommended to use **Redis** or **Memcached**. But as default we only provide **Redis**.
+- Cache for multiserver is recommended to use **Redis** because it is very fast and save bandwidth.
