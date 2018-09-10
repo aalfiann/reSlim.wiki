@@ -26,6 +26,7 @@ Folder system is inside **src** folder
         * Logs.php (For handle Log Server)
         * Mailer.php (For sending mail)
         * Pagination.php (For pagination json response)
+        * ParallelRequest.php (For send request in parallel/non blocking)
         * SimpleCache.php (For handle cache server side)
         * UniversalCache.php (For handle cache with json format key-value only)
         * Upload.php (For user upload and management file)
