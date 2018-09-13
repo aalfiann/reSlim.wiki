@@ -7,5 +7,9 @@ Today, PHP7.2 has very big improvement for performance and NGINX is the best ser
 - IP Public static
 - Registered domain
 
-### A. Set Hostname
-
+### A. Install Ajenti + Ajenti-V
+- Set Hostname
+```
+nano /etc/hostname
+nano /etc/hosts
+```
