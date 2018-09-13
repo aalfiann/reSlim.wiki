@@ -213,3 +213,8 @@ sudo service ajenti restart
     deny all;
   }
   ```
+  See in this picture  
+  ![](https://i.imgur.com/TU0PMEy.png)
+
+- Done  
+  Now PHP7.2 and NGINX will work perfectly for reSlim
