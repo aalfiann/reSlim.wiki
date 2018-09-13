@@ -78,8 +78,9 @@ sudo service ajenti restart
 ```
 
 ### B. Setup reSlim on Ajenti
+- In this case assume your domain is `server1.omovv.com`
 - Go to https://yourip:8000  
-    Username: root
+    Username: root  
     Password: admin
 
 - Change default password  
@@ -90,4 +91,8 @@ sudo service ajenti restart
   After done you can see your website like in this picture:  
   ![](https://i.imgur.com/hef0FzQ.png)
 
-- 
+- Now click `Manage` then on `General` tab input like in this picture  
+  ![](https://i.imgur.com/80kf0Lt.png)
+
+- Now on `Domain` tab input like in this picture  
+  ![](https://i.imgur.com/fEKXhnb.png)
