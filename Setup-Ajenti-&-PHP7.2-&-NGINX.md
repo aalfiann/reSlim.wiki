@@ -1,13 +1,13 @@
-How to setup Ajenti & PHP7.2 & NGINX
+How to setup Ajenti & PHP7 & NGINX
 ---
-Today, PHP7.2 has very big improvement for performance and NGINX is the best server to handle thousand concurrent connections. So in this tutorial we will run PHP7.2 & NGINX in Ubuntu 14.04 and Ajenti-V Panel for easy to manage multiple website hosting.
+Today, PHP7 has very big improvement for performance and NGINX is the best server to handle thousand concurrent connections. So in this tutorial we will run PHP7 & NGINX in Ubuntu 14.04 and Ajenti-V Panel for easy to manage multiple website hosting.
 
 ### Requirements
 - VPS with fresh installed Ubuntu 14.04
 - IP Public static
 - Registered domain
 
-### A. Install Ajenti + Ajenti-V + PHP7.2 + NGINX
+### A. Install Ajenti + Ajenti-V + PHP7 + NGINX
 - Set Hostname
 ```
 nano /etc/hostname
@@ -52,7 +52,7 @@ sudo apt-get update
 
 - Install Ajenti-v
 ```
-sudo apt-get install ajenti-v ajenti-v-nginx ajenti-v-mysql ajenti-v-php7.2-fpm php7.2-mysql php7.2-curl php7.2-json php7.2-gd php7.2-curl php7.2-zip -y
+sudo apt-get install ajenti-v ajenti-v-nginx ajenti-v-mysql ajenti-v-php7.0-fpm php7.0-mysql php7.0-curl php7.0-json php7.0-gd php7.0-curl php7.0-zip -y
 ```
 
 - If you want FTP
@@ -216,5 +216,10 @@ sudo service ajenti restart
   See in this picture  
   ![](https://i.imgur.com/TU0PMEy.png)
 
+- Now click Apply Changes
+
 - Done  
-  Now PHP7.2 and NGINX will work perfectly for reSlim
+  Now PHP7 and NGINX will work perfectly for reSlim
+
+### C. Throubleshoot  
+If NGINX fail to start, because address with port 80 already in used. This is commonly that apache is still use that port, so you have to kill it process and try to start nginx service again.
