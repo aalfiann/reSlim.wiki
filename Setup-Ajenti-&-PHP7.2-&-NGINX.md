@@ -13,3 +13,15 @@ Today, PHP7.2 has very big improvement for performance and NGINX is the best ser
 nano /etc/hostname
 nano /etc/hosts
 ```
+
+- Set Timezone
+```
+dpkg-reconfigure tzdata
+```
+
+- Reboot to refresh the hostname
+```
+reboot
+```
+
+- 
