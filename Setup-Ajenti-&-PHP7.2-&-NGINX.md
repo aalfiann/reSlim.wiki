@@ -7,7 +7,7 @@ Today, PHP7.2 has very big improvement for performance and NGINX is the best ser
 - IP Public static
 - Registered domain
 
-### A. Install Ajenti + Ajenti-V
+### A. Install Ajenti + Ajenti-V + PHP7.2 + NGINX
 - Set Hostname
 ```
 nano /etc/hostname
@@ -24,4 +24,38 @@ dpkg-reconfigure tzdata
 reboot
 ```
 
-- 
+- Install Ajenti Core
+```
+apt-get update
+wget http://repo.ajenti.org/debian/key -O- | apt-key add -
+echo "deb http://repo.ajenti.org/ng/debian main main ubuntu" >> /etc/apt/sources.list
+apt-get update
+apt-get install ajenti -y
+service ajenti restart
+```
+
+- Uninstall Apache2 if any
+```
+sudo apt-get autoremove && sudo apt-get remove apache2* -y
+```
+
+- Install Properties common
+```
+sudo apt-get install -y software-properties-common -y
+```
+
+- Add repository PHP7
+```
+sudo apt-add-repository ppa:ondrej/php
+sudo apt-get update
+```
+
+- Install Ajenti-v
+```
+sudo apt-get install ajenti-v ajenti-v-nginx ajenti-v-mysql ajenti-v-php7.2-fpm php7.2-mysql php7.2-curl php7.2-json php7.2-gd php7.2-curl php7.2-zip -y
+```
+
+- If you want FTP
+```
+sudo apt-get install ajenti-v-ftp-pureftpd -y
+```
