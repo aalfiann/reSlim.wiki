@@ -221,5 +221,14 @@ sudo service ajenti restart
 - Done  
   Now PHP7 and NGINX will work perfectly for reSlim
 
-### C. Throubleshoot  
-If NGINX fail to start, because address with port 80 already in used. This is commonly that apache is still use that port, so you have to kill it process and try to start nginx service again.
+- Troubleshoot  
+  If NGINX fail to start, because address with port 80 already in used. This is commonly that apache is still use that 
+  port, so you have to kill it process and try to start nginx service again.
+
+### C. Upload reSlim files with FTP  
+- Go to `FTP` tab then set your credential login  
+  See like in this picture  
+  ![](https://i.imgur.com/HrXVXyd.png)
+
+- Now you can directly upload files through FTP with Filezilla or any software for FTP.
+- Done
