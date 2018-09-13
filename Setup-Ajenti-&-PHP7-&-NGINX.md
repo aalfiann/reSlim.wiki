@@ -243,4 +243,4 @@ sudo service ajenti restart
 - To manage it, you can use Navicat or Mysql Workbench installed on your computer
 
 Note:  
-- For MySQL database, we recommend you to make separate on different server, to get best performance and easy to maintenance in the future.
+- For Email and MySQL database, we recommend you to make separate on different server, to get best performance and easy to maintenance in the future.
