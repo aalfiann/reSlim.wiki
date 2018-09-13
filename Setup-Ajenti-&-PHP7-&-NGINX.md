@@ -243,4 +243,4 @@ sudo service ajenti restart
 - To manage it, you can use Navicat or Mysql Workbench installed on your computer
 
 Note:  
-- For MySQL database, we recommend you to make separate on different server, because MySQL on ajenti is very limited feature and not flexible. There is no built-in MySQL admin application like PHPMyAdmin.
+- For MySQL database, we recommend you to make separate on different server, to get best performance and easy to maintenance in the future.
