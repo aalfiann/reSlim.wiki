@@ -76,3 +76,18 @@ sudo service php7.0-fpm restart
 sudo service nginx restart
 sudo service ajenti restart
 ```
+
+### B. Setup reSlim on Ajenti
+- Go to https://yourip:8000  
+    Username: root
+    Password: admin
+
+- Change default password  
+  To change password is on `Password` menu
+
+- Go to `Websites` menu  
+  Input your domain in `New` field, then click `Create`  
+  After done you can see your website like in this picture:  
+  ![](https://i.imgur.com/hef0FzQ.png)
+
+- 
