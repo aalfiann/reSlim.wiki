@@ -1,2 +1,2 @@
-How to make reSlim Go Online with PHP7.2 + NGINX
+Make reSlim Go Online with PHP7.2 + NGINX
 ---
