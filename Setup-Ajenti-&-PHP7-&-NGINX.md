@@ -232,3 +232,12 @@ sudo service ajenti restart
 
 - Now you can directly upload files through FTP with Filezilla or any software for FTP.
 - Done
+
+### D. MySQL Database
+- Go to `MySQL` tab for setup database
+- After successful created and login then you have to create database name and user
+- Then just Grant All Access
+- To manage it, you can use Navicat or Mysql Workbench installed on your computer
+
+Note:  
+- For MySQL database, we recommend you to make separate on different server, because MySQL on ajenti is very limited feature and not flexible. There is no built-in MySQL admin application like PHPMyAdmin.
