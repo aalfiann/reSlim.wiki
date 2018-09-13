@@ -59,3 +59,20 @@ sudo apt-get install ajenti-v ajenti-v-nginx ajenti-v-mysql ajenti-v-php7.2-fpm 
 ```
 sudo apt-get install ajenti-v-ftp-pureftpd -y
 ```
+
+- If you want mail
+```
+sudo apt-get install ajenti-v-mail -y
+```
+
+- If you want POP support (for gmail etc.)
+```
+sudo apt-get install courier-pop -y
+```
+
+- Restart All Services
+```
+sudo service php7.0-fpm restart
+sudo service nginx restart
+sudo service ajenti restart
+```
