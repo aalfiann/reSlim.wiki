@@ -96,3 +96,120 @@ sudo service ajenti restart
 
 - Now on `Domain` tab input like in this picture  
   ![](https://i.imgur.com/fEKXhnb.png)
+
+- Now on `Ports` tab input like in this picture  
+  ![](https://i.imgur.com/pzM8mHL.png)
+
+- Skip the `SSL` tab, then click the `Content` tab  
+  - For the first time you have to create PHP FastCGI  
+    ![](https://i.imgur.com/OgbcyDR.png)
+  - Then, in Advanced field you can paste this code:  
+    ```
+    try_files $uri =404;
+    fastcgi_split_path_info ^(.+\.php)(/.+)$;
+    fastcgi_pass_header Authorization;
+    ```
+    See like in this picture  
+    ![](https://i.imgur.com/0mb01nN.png)
+
+- Now on `Advanced` tab menu, paste this nginx conf:  
+  ```
+# Basic Security
+server_tokens off;
+add_header X-Frame-Options SAMEORIGIN;
+add_header X-Content-Type-Options nosniff;
+add_header X-XSS-Protection "1; mode=block";
+
+# Compression
+gzip on;
+
+# Compression level (1-9).
+# 5 is a perfect compromise between size and cpu usage, offering about
+# 75% reduction for most ascii files (almost identical to level 9).
+gzip_comp_level    5;
+
+# Don't compress anything that's already small and unlikely to shrink much
+# if at all (the default is 20 bytes, which is bad as that usually leads to
+# larger files after gzipping).
+gzip_min_length    256;
+
+# Compress data even for clients that are connecting to us via proxies,
+# identified by the "Via" header (required for CloudFront).
+gzip_proxied       any;
+
+# Tell proxies to cache both the gzipped and regular version of a resource
+# whenever the client's Accept-Encoding capabilities header varies;
+# Avoids the issue where a non-gzip capable client (which is extremely rare
+# today) would display gibberish if their proxy gave them the gzipped version.
+gzip_vary          on;
+
+# Compress all output labeled with one of the following MIME-types.
+gzip_types
+  application/atom+xml
+  application/javascript
+  application/json
+  application/ld+json
+  application/manifest+json
+  application/rss+xml
+  application/vnd.geo+json
+  application/vnd.ms-fontobject
+  application/x-font-ttf
+  application/x-web-app-manifest+json
+  application/xhtml+xml
+  application/xml
+  font/opentype
+  image/bmp
+  image/svg+xml
+  image/x-icon
+  text/cache-manifest
+  text/css
+  text/plain
+  text/vcard
+  text/vnd.rim.location.xloc
+  text/vtt
+  text/x-component
+  text/x-cross-domain-policy;
+# text/html is always compressed by gzip module
+
+# Don't compress for older Internet Explorer
+gzip_disable "MSIE [1-6]\.(?!.*SV1)";
+
+# This order might seem weird - this is attempted to match last if rules below fail.
+location / {
+    try_files $uri $uri/ /api/index.php?$args;
+    access_log off;
+}
+
+# Directives to send expires headers and turn off 404 error logging.
+location ~* ^.+\.(ogg|ogv|svg|svgz|eot|otf|woff|mp4|ttf|rss|atom|jpg|jpeg|gif|png|ico|zip|tgz|gz|rar|bz2|doc|xls|exe|ppt|tar|mid|midi|wav|bmp|rtf)$ {
+		access_log off; 
+		log_not_found off; 
+		expires max;
+		add_header Pragma public;
+		add_header Cache-control "public";
+}
+
+location = /favicon.ico {
+    log_not_found off;
+    access_log off;
+}
+
+location = /robots.txt {
+    allow all;
+    log_not_found off;
+    access_log off;
+}
+
+# Deny all attempts to access hidden files such as .htaccess, .htpasswd, .DS_Store (Mac).
+# Keep logging the requests to parse later (or to pass to firewall utilities such as fail2ban)
+location ~ /\. {
+    deny all;
+}
+
+# Deny access to any files with a .php extension in the uploads directory
+# Works in sub-directory installs and also in multisite network
+# Keep logging the requests to parse later (or to pass to firewall utilities such as fail2ban)
+location ~* /(?:upload)/.*\.php$ {
+    deny all;
+}
+  ```
