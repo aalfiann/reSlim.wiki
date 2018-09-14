@@ -39,46 +39,58 @@ service ajenti restart
 
 - Uninstall Apache2 if any
 ```
-sudo apt-get autoremove && sudo apt-get remove apache2* -y
+apt-get autoremove && apt-get remove apache2* -y
 ```
 
 - Install Properties common
 ```
-sudo apt-get install -y software-properties-common -y
+apt-get install -y software-properties-common -y
 ```
 
 - Add repository PHP7
 ```
-sudo apt-add-repository ppa:ondrej/php
-sudo apt-get update
+apt-add-repository ppa:ondrej/php
+apt-get update
 ```
 
 - Install Ajenti-v
 ```
-sudo apt-get install ajenti-v ajenti-v-nginx ajenti-v-mysql ajenti-v-php7.0-fpm php7.0-mysql php7.0-curl php7.0-json php7.0-gd php7.0-curl php7.0-zip -y
+apt-get install ajenti-v ajenti-v-nginx -y
 ```
+
+- Install PHP7
+```
+apt-get install ajenti-v-php7.0-fpm php7.0-mysql php7.0-curl php7.0-json php7.0-gd php7.0-curl php7.0-zip -y
+```
+Note: If you want to use PHP7.2 just change `7.0` to `7.2`
 
 - If you want FTP
 ```
-sudo apt-get install ajenti-v-ftp-pureftpd -y
+apt-get install ajenti-v-ftp-pureftpd -y
+```
+
+- If you want MySQL
+```
+apt-get install ajenti-v-mysql
 ```
 
 - If you want mail
 ```
-sudo apt-get install ajenti-v-mail -y
+apt-get install ajenti-v-mail -y
 ```
 
 - If you want POP support (for gmail etc.)
 ```
-sudo apt-get install courier-pop -y
+apt-get install courier-pop -y
 ```
 
 - Restart All Services
 ```
-sudo service php7.0-fpm restart
-sudo service nginx restart
-sudo service ajenti restart
+service php7.0-fpm restart
+service nginx restart
+service ajenti restart
 ```
+Note: If you use php7.2 then it becomes `service php7.2-fpm restart`
 
 ### B. Setup reSlim on Ajenti
 - In this case assume your domain is `server1.omovv.com`
