@@ -66,7 +66,7 @@ Note: If you want to use PHP7.2 just change `7.0` to `7.2`
 
 - If you want FTP
 ```
-apt-get install ajenti-v-ftp-pureftpd -y
+apt-get install pure-ftpd ajenti-v-ftp-pureftpd -y
 ```
 
 - If you want MySQL
