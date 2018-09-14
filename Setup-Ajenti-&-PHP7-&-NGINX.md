@@ -1,12 +1,12 @@
 How to setup Ajenti & PHP7 & NGINX
 ---
-Today, PHP7 has very big improvement for performance and NGINX is the best server to handle thousand concurrent connections. So in this tutorial we will run PHP7 & NGINX in Ubuntu 14.04 and Ajenti-V Panel for easy to manage multiple website hosting.
+Today, PHP7 has very big improvement for performance and NGINX is the best server to handle thousand concurrent connections. So in this tutorial we will run PHP7 & NGINX in Ubuntu 16.04 and Ajenti-V Panel for easy to manage multiple website hosting.
 
 ### Why we use Ajenti?
 We choose ajenti because it is open source and core admin system is made with phyton. Also we can run pure NGINX (not reverse proxy) or Nodejs server.
 
 ### Requirements
-- VPS with fresh installed Ubuntu 14.04
+- VPS with fresh installed Ubuntu 16.04
 - IP Public static
 - Registered domain
 
@@ -67,6 +67,9 @@ Note: If you want to use PHP7.2 just change `7.0` to `7.2`
 - If you want FTP
 ```
 apt-get install pure-ftpd ajenti-v-ftp-pureftpd -y
+iptables -I INPUT -p tcp -m tcp --dport 20 -j ACCEPT
+iptables -I INPUT -p tcp -m tcp --dport 21 -j ACCEPT
+service iptables save
 ```
 
 - If you want MySQL
