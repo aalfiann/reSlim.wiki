@@ -44,7 +44,7 @@ apt-get autoremove && apt-get remove apache2* -y
 
 - Install Properties common
 ```
-apt-get install -y software-properties-common -y
+apt-get install software-properties-common -y
 ```
 
 - Add repository PHP7
