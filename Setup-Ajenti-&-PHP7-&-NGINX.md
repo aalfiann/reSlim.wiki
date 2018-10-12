@@ -67,9 +67,6 @@ Note: If you want to use PHP7.2 just change `7.0` to `7.2`
 - If you want FTP
 ```
 apt-get install pure-ftpd ajenti-v-ftp-pureftpd -y
-iptables -I INPUT -p tcp -m tcp --dport 20 -j ACCEPT
-iptables -I INPUT -p tcp -m tcp --dport 21 -j ACCEPT
-service iptables save
 ```
 
 - If you want MySQL
