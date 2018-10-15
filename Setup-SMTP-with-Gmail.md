@@ -23,3 +23,4 @@ $config['smtp']['debug'] = 0;
 
 Note: 
 - For the first time, you will get critical message from gmail, then just check activity and confirm that was me.
+- If your server IP address was changed, you need to check activity and reconfirm that was me again.
