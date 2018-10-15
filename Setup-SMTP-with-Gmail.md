@@ -1,5 +1,10 @@
-Here is the example smtp config to be working with smtp gmail
+Setup SMTP with Gmail
 ---
+1. Login to your gmail
+2. Go to this link >> https://myaccount.google.com/security?pli=1#connectedapps
+3. Enable Less Secure Apps
+
+### Here is the example smtp config to be working with smtp gmail
 ```php
 /**
  * Configuration SMTP for Mailer
