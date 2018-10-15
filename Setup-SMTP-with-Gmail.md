@@ -1,4 +1,4 @@
-Here is the example to be working with smtp gmail
+Here is the example smtp config to be working with smtp gmail
 ---
 ```php
 /**
