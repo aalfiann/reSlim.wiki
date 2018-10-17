@@ -260,7 +260,7 @@ Note:
 ### E. Firewall Basic Security
 To protect your ajenti server, you should create firewall basic rule.  
 See picture below.  
-![](https://i.imgur.com/AgPdCGY.png)  
+![](https://i.imgur.com/vcriTXJ.png)  
 Note:  
 - Also create same rule on firewall (ipv6)
 - For better security, you should change default port for SSH and Mysql Database (if any).
