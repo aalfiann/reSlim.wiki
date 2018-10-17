@@ -260,8 +260,8 @@ Note:
 ### E. Firewall Basic Security
 To protect your ajenti server, you should create firewall basic rule.  
 See picture below.  
-![](https://i.imgur.com/Sqrr82P.png)  
+![](https://i.imgur.com/FzUtdSj.png)  
 Note:  
 - Leave default for firewall (ipv6)
 - For better security, you should change default port for SSH.
-- If FTP not working because this firewall, just try with SFTP. (actually i never use pure-ftpd in my production server, everything through SSH)
+- Disable **FTP** and use **SFTP** for more secure.
