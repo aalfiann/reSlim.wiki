@@ -262,6 +262,6 @@ To protect your ajenti server, you should create firewall basic rule.
 See picture below.  
 ![](https://i.imgur.com/FzUtdSj.png)  
 Note:  
-- Leave default for firewall (ipv6)
+- Disable **FTP** and use **SFTP** for more secure (you won't see port 20,21 for FTP because just don't use it).
 - For better security, you should change default port for SSH.
-- Disable **FTP** and use **SFTP** for more secure.
+- Leave default for firewall (ipv6).
