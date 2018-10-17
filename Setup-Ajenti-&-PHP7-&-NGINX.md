@@ -256,3 +256,11 @@ Note: If you use php7.2 then it becomes `service php7.2-fpm restart`
 
 Note:  
 - For Email and MySQL database, we recommend you to make separate on different server, to get best performance and easy to maintenance in the future.
+
+### E. Firewall Basic Security
+To protect your ajenti server, you should create firewall basic rule.  
+See picture below.  
+![](https://i.imgur.com/AgPdCGY.png)  
+Note:  
+- Also create same rule on firewall (ipv6)
+- For better security, you should change default port for SSH and Mysql Database (if any).
