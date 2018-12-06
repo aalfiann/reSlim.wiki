@@ -84,7 +84,7 @@ nano /etc/mysql/mysql.conf.d/mysqld.cnf
 ```
 apt-get install ajenti-v-mail -y
 ```  
-Don't forget to allow smtp port 25, 143, 465, 587, 993, 2525, 2526
+Don't forget to allow imap, pop3 and smtp port 25, 143, 465, 587, 993, 2525, 2526
 
 - If you want POP support (for gmail etc.)
 ```
