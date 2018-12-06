@@ -73,12 +73,12 @@ apt-get install pure-ftpd ajenti-v-ftp-pureftpd -y
 ```
 apt-get install ajenti-v-mysql
 ```  
-If you need mysql to be allowed access remotely,  
+  If you need mysql to be allowed access remotely,  
 ```
-nano /etc/mysql/mysql.conf.d/mysqld.cnf`  
+nano /etc/mysql/mysql.conf.d/mysqld.cnf  
 ```  
-Set bind-address = 0.0.0.0  
-Then restart MySQL `service mysqld restart`
+  Set bind-address = 0.0.0.0  
+  Then restart MySQL `service mysqld restart`
 
 - If you want mail
 ```
