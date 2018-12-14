@@ -238,6 +238,19 @@ Note: If you use php7.2 then it becomes `service php7.2-fpm restart`
   See in this picture  
   ![](https://i.imgur.com/TU0PMEy.png)
 
+- Now on Custom Top Level Configuration  
+  Note:  
+  - Change yourdomain.com with your current domain
+  - Be careful, if you run in multiple website, this top level configuration will affect to all your websites.  
+  ```
+  server {
+    server_name www.yourdomain.com;
+    return 301 $scheme://yourdomain.com$request_uri;
+  }
+  ```
+  See in this picture
+  ![](https://i.imgur.com/sQJtv48.png)
+
 - Now click Apply Changes
 
 - Done  
