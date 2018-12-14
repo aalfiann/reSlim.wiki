@@ -241,7 +241,7 @@ Note: If you use php7.2 then it becomes `service php7.2-fpm restart`
 - Now on Custom Top Level Configuration  
   Note:  
   - Change yourdomain.com with your current domain
-  - Be careful, if you run in multiple website, this top level configuration will affect to all your websites.  
+  - This top level configuration will not afffect to your other websites because it is wrapped inside server block.
   ```
   server {
     server_name www.yourdomain.com;
@@ -251,6 +251,14 @@ Note: If you use php7.2 then it becomes `service php7.2-fpm restart`
   See in this picture
   ![](https://i.imgur.com/sQJtv48.png)
 
+- If you want to add simple layer7 ddos mitigation  
+  Note:  
+  - Be careful, if you run in multiple website, this top level configuration will affect to all your websites.
+  - Because this configuration is not wrapped inside server block  
+  ```
+  limit_conn_zone $http_x_forwarded_for zone=conperiplimit:16m;
+  limit_conn conperiplimit 10;
+  ```
 - Now click Apply Changes
 
 - Done  
