@@ -1,1 +1,1 @@
-[https://enrondata.readthedocs.io/en/latest/](https://enrondata.readthedocs.io/en/latest/)
+[https://aalfiann.github.io/documents/web/mangakamu/](https://aalfiann.github.io/documents/web/mangakamu/)
