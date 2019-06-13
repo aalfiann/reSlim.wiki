@@ -1,1 +1,0 @@
-[https://aalfiann.github.io/documents/web/mangakamu/](https://aalfiann.github.io/documents/web/mangakamu/)
