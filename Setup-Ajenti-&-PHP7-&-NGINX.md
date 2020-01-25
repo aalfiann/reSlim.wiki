@@ -37,6 +37,19 @@ apt-get install ajenti -y
 service ajenti restart
 ```
 
+> If you are using ubuntu 18.04
+```
+apt-get update
+wget http://repo.ajenti.org/debian/key -O- | apt-key add -
+echo "deb http://repo.ajenti.org/ng/debian main main ubuntu" >> /etc/apt/sources.list
+apt-get install python-pillow
+wget http://ftp.ubuntu.com/ubuntu/ubuntu/pool/universe/p/pillow/python-imaging_3.1.2-0ubuntu1.1_all.deb
+dpkg -i python-imaging_3.1.2-0ubuntu1.1_all.deb
+apt-get update
+apt-get install ajenti -y
+service ajenti restart
+```
+
 - Uninstall Apache2 if any
 ```
 apt-get autoremove && apt-get remove apache2* -y
