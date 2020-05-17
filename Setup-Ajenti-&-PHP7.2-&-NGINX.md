@@ -1,6 +1,6 @@
 How to setup Ajenti & PHP7 & NGINX
 ---
-Today, PHP7 has very big improvement for performance and NGINX is the best server to handle thousand concurrent connections. So in this tutorial we will run PHP7 & NGINX in Ubuntu 16.04 and Ajenti-V Panel for easy to manage multiple website hosting.
+Today, PHP7.2 has very big improvement for performance and NGINX is the best server to handle thousand concurrent connections. So in this tutorial we will run PHP7 & NGINX in Ubuntu 16.04 and Ajenti-V Panel for easy to manage multiple website hosting.
 
 ### Why we use Ajenti?
 We choose ajenti because it is open source and core admin system is made with phyton. Also we can run pure NGINX (not reverse proxy) or Nodejs server.
@@ -10,7 +10,7 @@ We choose ajenti because it is open source and core admin system is made with ph
 - IP Public static
 - Registered domain
 
-### A. Install Ajenti + Ajenti-V + PHP7 + NGINX
+### A. Install Ajenti + Ajenti-V + PHP7.2 + NGINX
 - Set Hostname
 ```
 nano /etc/hostname
@@ -40,8 +40,8 @@ service ajenti restart
 > If you meet error with phyton-imaging dependencies not installed
 ```
 apt-get install python-pillow
-wget http://ftp.ubuntu.com/ubuntu/ubuntu/pool/universe/p/pillow/python-imaging_3.1.2-0ubuntu1.1_all.deb
-dpkg -i python-imaging_3.1.2-0ubuntu1.1_all.deb
+wget http://ftp.ubuntu.com/ubuntu/ubuntu/pool/universe/p/pillow/python-imaging_3.1.2-0ubuntu1.3_all.deb
+dpkg -i python-imaging_3.1.2-0ubuntu1.3_all.deb
 apt-get update
 apt-get install ajenti -y
 service ajenti restart
@@ -68,11 +68,11 @@ apt-get update
 apt-get install ajenti-v ajenti-v-nginx -y
 ```
 
-- Install PHP7
+- Install PHP7.2
 ```
-apt-get install ajenti-v-php7.0-fpm php7.0-mysql php7.0-curl php7.0-json php7.0-xml php7.0-gd php7.0-zip php7.0-mbstring -y
+apt-get install ajenti-v-php7.2-fpm php7.2-mysql php7.2-curl php7.2-json php7.2-xml php7.2-gd php7.2-zip php7.2-mbstring -y
 ```
-Note: If you want to use PHP7.2 just change `7.0` to `7.2`
+Note: If you want to use PHP7.4 just change `7.2` to `7.4`
 
 - If you want FTP
 ```
@@ -103,11 +103,11 @@ apt-get install courier-pop -y
 
 - Restart All Services
 ```
-service php7.0-fpm restart
+service php7.2-fpm restart
 service nginx restart
 service ajenti restart
 ```
-Note: If you use php7.2 then it becomes `service php7.2-fpm restart`
+Note: If you use php7.4 then it becomes `service php7.4-fpm restart`
 
 ### B. Setup reSlim on Ajenti
 - In this case assume your domain is `server1.omovv.com`
@@ -232,10 +232,32 @@ Note: If you use php7.2 then it becomes `service php7.2-fpm restart`
     access_log off;
   }
 
-  # Deny all attempts to access hidden files such as .htaccess, .htpasswd, .DS_Store (Mac).
-  # Keep logging the requests to parse later (or to pass to firewall utilities such as fail2ban)
+  # Deny all attempts to access hidden files/folders such as .git, .htaccess, .htpasswd, .DS_Store (Mac), etc...
   location ~ /\. {
     deny all;
+    access_log off;
+    log_not_found off;
+  }
+
+  # Deny yaml, twig, markdown, ini file access
+  location ~* /.+\.(markdown|md|twig|yaml|yml|ini)$ {
+    deny all;
+    access_log off;
+    log_not_found off;
+  }
+
+  # Deny all grunt, package files
+  location ~* (Gruntfile|package)\.(js|json|jsonc)$ {
+    deny all;
+    access_log off;
+    log_not_found off;
+  }
+
+  # Deny all composer files
+  location ~* composer\. {
+    deny all;
+    access_log off;
+    log_not_found off;
   }
 
   # Deny access to any files with a .php extension in the uploads directory
@@ -272,7 +294,7 @@ Note: If you use php7.2 then it becomes `service php7.2-fpm restart`
 - Now click Apply Changes
 
 - Done  
-  Now PHP7 and NGINX will work perfectly for reSlim
+  Now PHP7.2 and NGINX will work perfectly for reSlim
 
 - Troubleshoot  
   If NGINX fail to start, because address with port 80 already in used. This is commonly that apache is still use that 
