@@ -40,8 +40,8 @@ service ajenti restart
 > If you meet error with phyton-imaging dependencies not installed
 ```
 apt-get install python-pillow
-wget http://ftp.ubuntu.com/ubuntu/ubuntu/pool/universe/p/pillow/python-imaging_3.1.2-0ubuntu1.3_all.deb
-dpkg -i python-imaging_3.1.2-0ubuntu1.3_all.deb
+wget http://ftp.ubuntu.com/ubuntu/ubuntu/pool/universe/p/pillow/python-imaging_3.1.2-0ubuntu1.6_all.deb
+dpkg -i python-imaging_3.1.2-0ubuntu1.6_all.deb
 apt-get update
 apt-get install ajenti -y
 service ajenti restart
