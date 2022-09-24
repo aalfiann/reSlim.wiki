@@ -70,7 +70,7 @@ apt-get install ajenti-v ajenti-v-nginx -y
 
 - Install PHP7.2
 ```
-apt-get install ajenti-v-php7.2-fpm php7.2-mysql php7.2-curl php7.2-json php7.2-xml php7.2-gd php7.2-zip php7.2-mbstring -y
+apt-get install ajenti-v-php7.2-fpm php7.2-mysql php7.2-curl php7.2-json php7.2-xml php7.2-gd php7.2-zip php7.2-mbstring php7.2-bcmath -y
 ```
 Note: If you want to use PHP7.4 just change `7.2` to `7.4`
 
